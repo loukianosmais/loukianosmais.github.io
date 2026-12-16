@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loukianos Mais</title>
+<meta name="description" content="Loukianos Mais — economics student at AUEB building things where data, AI and hardware meet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e0e10;--s1:#151518;--s2:#1c1c20;--ink:#ede8df;--mute:#9a958c;--line:#2a2825;--gold:#c9a45c;--gold2:#e3c98f;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Space Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}
+h3{font-size:clamp(26px,3vw,32px)}
+p{margin:0 0 1em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.sec{padding:clamp(72px,10vw,120px) 0;border-top:1px solid var(--line)}
+.num{font-family:var(--mono);font-size:13px;color:var(--gold);margin-bottom:18px;display:block}
+.lede{color:var(--mute);max-width:62ch}
+.tag{display:inline-block;font-size:13px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mute);margin:0 6px 6px 0}
+.tag.g{border-color:#5a4a28;color:var(--gold2)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(14,14,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.mark{font-family:var(--serif);font-size:24px;text-decoration:none;color:var(--ink)}
+.mark b{color:var(--gold);font-weight:500}
+.links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+.links a{text-decoration:none;color:var(--mute);font-size:14px;white-space:nowrap;padding:10px 0}
+.links a:hover{color:var(--ink)}
+@media(max-width:720px){.links a:not(.k){display:none}}
+</style>
+<nav><div class="wrap">
+<a class="mark" href="#top">L<b>.</b>M</a>
+<div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#community">Community</a><a href="#certifications">Certifications</a><a href="#toolkit">Toolkit</a><a href="#outdoors">Outdoors</a><a class="k" href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{padding:clamp(56px,9vw,110px) 0 clamp(64px,9vw,110px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(64px,11vw,140px);line-height:.92;letter-spacing:-.01em}
+.hero h1 i{color:var(--gold);font-style:italic}
+.hero .say{font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);line-height:1.3;margin:28px 0 18px;max-width:30ch}
+.hero .meta{color:var(--mute);font-size:15px;margin-bottom:28px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:4px;text-decoration:none;font-size:15px;transition:border-color .2s,color .2s}
+.btn:hover{border-color:var(--gold);color:var(--gold2)}
+.btn.p{background:var(--gold);color:#16130c;border-color:var(--gold)}
+.btn.p:hover{background:var(--gold2);color:#16130c}
+.now{border:1px solid var(--line);border-radius:6px;background:var(--s1);padding:clamp(22px,3vw,34px)}
+.now h2{font-size:30px;margin-bottom:18px}
+.now h2 i{color:var(--gold)}
+.now div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.now span{font-size:13px;color:var(--gold)}
+.now p{margin:0;font-size:15px}
+.now small{display:block;color:var(--mute);font-size:13px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+<div>
+<h1>Loukianos<br><i>Mais</i></h1>
+<p class="say">I'm Loukianos, an economics student who builds things where data, AI and hardware meet.</p>
+<p class="meta">International Economics · Athens University of Economics and Business · 2nd year</p>
+<div class="btns">
+<a class="btn p" href="#work">See my work</a>
+<a class="btn" href="https://www.linkedin.com/in/loukianos-mais/">LinkedIn</a>
+<a class="btn" href="https://github.com/loukianosmais">GitHub</a>
+<a class="btn" href="https://www.instagram.com/louk.mais/">Instagram</a>
+</div>
+</div>
+<aside class="now">
+<h2>Right <i>now</i></h2>
+<div><span>Studying</span><p>International Economics<small>AUEB · 2nd year</small></p></div>
+<div><span>Building</span><p>Safeat, as COO<small>2nd place at ACE Idea Factory · in development</small></p></div>
+<div><span>Volunteering</span><p>ACE Innovacers<small>Fundraising and event management</small></p></div>
+<div><span>Exploring</span><p>AI agents, LLMs and hardware<small>Claude, Arduino, data</small></p></div>
+</aside>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px)}
+.about .story p{font-size:18px;line-height:1.75}
+.about .story p:first-child::first-letter{font-family:var(--serif);float:left;font-size:72px;line-height:.85;padding:6px 10px 0 0;color:var(--gold)}
+.pull{font-family:var(--serif);font-style:italic;font-size:clamp(26px,3vw,34px);line-height:1.25;color:var(--gold2);margin-top:28px;max-width:20ch}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="about"><div class="wrap about">
+<div>
+<span class="num">01 — My story</span>
+<h2>Where the curiosity started.</h2>
+<p class="pull">Economics gives me the questions. Building is how I try to answer them.</p>
+</div>
+<div class="story">
+<p>It started with small LEGO robotics kits. A couple of motors, a sensor, a few blocks of code, and suddenly something on my desk was moving because I had told it to. Most of the time it even did what I meant. That feeling of turning an idea into something that actually works has stayed with me ever since, and it is the reason I still love hardware projects, robots and artificial intelligence.</p>
+<p>When it came to choosing a degree, though, I chose economics. I genuinely enjoy it: how it explains the choices people make, why markets move the way they do, and where value really comes from. Today I'm in my second year of International Economics at the Athens University of Economics and Business, and that curiosity hasn't faded.</p>
+<p>The two sides of me turned out to fit together better than I expected. An Arduino wired to sense the room around it, a comparison of fifty ETFs, a startup that has to prove it can pay for itself: each one is a question about how things work and what they're worth, answered by building something.</p>
+<p>I'm still early in all of this. I learn by making things, by showing up to events, and by working alongside people who know more than I do.</p>
+</div>
+</div></section>
+
+<style>
+.work-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,64px)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(40px,6vw,64px) 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj .k{font-size:14px;color:var(--mute);margin:12px 0 18px}
+.proj .k b{color:var(--gold2);font-weight:400}
+.proj ul{padding-left:1.1em;margin:0 0 18px;color:var(--mute)}
+.proj li{margin-bottom:4px}
+.proj li::marker{color:var(--gold)}
+.stage{background:var(--s1);border:1px solid var(--line);border-radius:6px;padding:clamp(18px,3vw,32px)}
+.more{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--gold2);text-decoration:none;font-size:15px;border-bottom:1px solid transparent}
+.more:hover{border-bottom-color:var(--gold2)}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="work"><div class="wrap">
+<div class="work-head">
+<div><span class="num">02 — The work</span><h2>Building, testing,<br>learning as I go.</h2></div>
+<p class="lede" style="margin:0;max-width:44ch">A startup, a data project, two Arduino builds and a small game. Most of them started as a question I couldn't stop thinking about.</p>
+</div>
+
+<style>
+.sfstage{background:#4a2378;border-radius:6px;padding:clamp(22px,4vw,40px) clamp(10px,3vw,28px);display:flex;justify-content:center;align-items:flex-start;gap:0;overflow:hidden;position:relative}
+.sfstage::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#5c2f91;right:-80px;top:-90px}
+.sfstage::after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:#8fe0b5;left:22px;bottom:26px}
+.phone{position:relative;z-index:1;flex:0 0 auto;width:clamp(170px,46%,236px);background:#120a1f;border-radius:38px;padding:8px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6),inset 0 0 0 1.5px #3b2a55}
+.phone.b{margin-left:-34px;margin-top:46px}
+.phone::before{content:"";position:absolute;right:-3px;top:110px;width:3px;height:54px;border-radius:0 2px 2px 0;background:#2a1d3d}
+.scr{background:#fbf8fd;color:#2a1745;border-radius:31px;overflow:hidden;font-size:11px;line-height:1.35;height:100%;font-family:var(--sans)}
+.sbar{display:flex;justify-content:space-between;align-items:center;padding:12px 18px 6px;font-weight:500;font-size:11px;position:relative}
+.sbar::after{content:"";position:absolute;left:50%;top:9px;transform:translateX(-50%);width:62px;height:18px;border-radius:12px;background:#120a1f}
+.sbar svg{display:block}
+.sh{display:flex;justify-content:space-between;align-items:center;padding:6px 14px 10px;font-weight:500;font-size:12px}
+.sh svg{width:14px;height:14px;stroke:#2a1745;fill:none;stroke-width:2}
+.eye{font-size:8.5px;letter-spacing:.08em;color:#7b3fb3;font-weight:500;padding:4px 14px 0}
+.big{display:flex;justify-content:space-between;align-items:center;padding:2px 14px 4px}
+.big b{font-size:19px;font-weight:500;color:#2a1745}
+.pen{width:28px;height:28px;border-radius:50%;background:#4a2378;display:grid;place-items:center}
+.sub{padding:0 14px 8px;color:#6c5a85;font-size:10px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);margin:0 12px;background:#efe8f5;border-radius:999px;padding:3px;font-size:9.5px;text-align:center;color:#6c5a85}
+.seg span{padding:5px 0;border-radius:999px}
+.seg .on{background:#fff;color:#4a2378;font-weight:500}
+.post{margin:10px 12px 14px;background:#fff;border:1px solid #ece3f3;border-radius:14px;overflow:hidden}
+.pwho{display:flex;gap:8px;align-items:center;padding:9px 10px 4px}
+.av{width:24px;height:24px;border-radius:50%;background:#c58ad8;color:#fff;display:grid;place-items:center;font-weight:500;font-size:11px}
+.pwho small{display:block;color:#8a7aa0;font-size:8.5px}
+.rec{font-size:8px;letter-spacing:.06em;color:#7b3fb3;font-weight:500;padding:2px 10px}
+.post h5{margin:0;padding:2px 10px 8px;font-size:12px;font-weight:500}
+.food{height:96px;background:#3a2412;display:grid;place-items:center}
+.pic{height:104px;margin:0 12px;border-radius:12px;background:#3a2412;display:grid;place-items:center;overflow:hidden}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:5px 12px 0}
+.thumbs span{height:34px;border-radius:8px;background:#5a3518}
+.thumbs span:nth-child(2){background:#6b4220}
+.thumbs span:last-child{background:#3a1f63;color:#fff;font-size:9px;display:grid;place-items:center}
+.rname{font-size:18px;font-weight:500;color:#4a2378;padding:10px 14px 2px}
+.rsub{padding:0 14px;color:#6c5a85;font-size:9.5px}
+.chips{display:flex;flex-wrap:wrap;gap:4px;padding:7px 14px}
+.chips span{padding:3px 7px;border-radius:999px;font-size:8.5px;font-weight:500;background:#efe6f7;color:#5b2d91}
+.chips .ok{background:#1f7a4d;color:#fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:4px 12px 16px}
+.tiles div{border:1px solid #ece3f3;border-radius:10px;padding:8px;background:#fff}
+.tiles i{display:grid;place-items:center;width:20px;height:20px;border-radius:6px;background:#efe6f7;margin-bottom:5px}
+.tiles b{display:block;font-weight:500;font-size:11px}
+.tiles small{color:#7a6a92;font-size:9px}
+@media(max-width:420px){.phone.b{margin-left:-48px}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}
+.stats div{border-top:1px solid var(--gold);padding-top:10px}
+.stats b{display:block;font-family:var(--serif);font-size:34px;font-weight:500;line-height:1;color:var(--gold2)}
+.stats span{font-size:13px;color:var(--mute)}
+.note{font-size:13px;color:#6d675c}
+</style>
+<article class="proj">
+<div>
+<span class="tag g">In development</span><span class="tag">2nd place · ACE Idea Factory</span>
+<h3 style="margin-top:12px">Safeat</h3>
+<p class="k">Startup · <b>COO</b> in a team of five · Nov 2026</p>
+<p>For people with coeliac disease, eating out is rarely relaxed. Options are hard to find, and it's often unclear whether a kitchen is truly safe. Safeat is a platform and community that helps them find certified gluten-free restaurants quickly, easily and safely.</p>
+<ul>
+<li>A map of safe restaurants near you</li>
+<li>Safe Score, a safety rating built by the community</li>
+<li>Reviews written by people with coeliac disease</li>
+<li>A community to share experiences and discoveries</li>
+</ul>
+<p>We took the idea from zero to a final pitch in about a week and a half at the ACE Idea Factory, ran our own market research, built a revenue model around restaurant partnerships, a subscription and targeted advertising, and finished second. I'm still developing it.</p>
+<div class="stats">
+<div><b>96%</b><span>positive about the idea</span></div>
+<div><b>84.6%</b><span>willing to pay for it</span></div>
+<div><b>22</b><span>safe places to launch with</span></div>
+</div>
+<p class="note">Figures from the team's own survey during the programme.</p>
+</div>
+<div class="sfstage" role="img" aria-label="Mock-ups of two Safeat app screens: the community feed and a restaurant page">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="pz" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#e2b36a"/><circle cx="50" cy="50" r="39" fill="#c8502c"/><circle cx="50" cy="50" r="39" fill="#f1d58f" opacity=".55"/><g fill="#9e2f1b"><circle cx="34" cy="36" r="7"/><circle cx="62" cy="32" r="6"/><circle cx="56" cy="62" r="7"/><circle cx="32" cy="62" r="5"/><circle cx="70" cy="52" r="5"/></g><g fill="#4f7a2e"><circle cx="46" cy="46" r="3"/><circle cx="44" cy="70" r="2.5"/><circle cx="68" cy="68" r="2.5"/><circle cx="50" cy="24" r="2.5"/></g><path d="M50 50L50 4M50 50L90 70M50 50L10 70" stroke="#b8893f" stroke-width="1.2" opacity=".6"/></symbol>
+<symbol id="sb" viewBox="0 0 44 10"><g fill="#2a1745"><rect x="0" y="6" width="3" height="4" rx=".5"/><rect x="4.5" y="4" width="3" height="6" rx=".5"/><rect x="9" y="2" width="3" height="8" rx=".5"/><rect x="13.5" y="0" width="3" height="10" rx=".5"/><rect x="24" y="1" width="17" height="8" rx="2.2" fill="none" stroke="#2a1745" stroke-width="1"/><rect x="25.5" y="2.5" width="13" height="5" rx="1"/><rect x="42" y="3.5" width="1.5" height="3" rx=".5"/></g></symbol>
+</defs></svg>
+<div class="phone"><div class="scr">
+<div class="sbar"><span>9:41</span><svg width="38" height="9"><use href="#sb"/></svg></div>
+<div class="eye">THE SAFEAT COMMUNITY</div>
+<div class="big"><b>Better together.</b><span class="pen"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></span></div>
+<div class="sub">Good finds. Real experiences. People who get it.</div>
+<div class="seg"><span class="on">For you</span><span>Nearby</span><span>Following</span></div>
+<div class="post">
+<div class="pwho"><span class="av">M</span><div><b style="font-weight:500">Maria K.</b><small>Coeliac · 2 days ago</small></div></div>
+<div class="rec">RESTAURANT TIP</div>
+<h5>The pizza night I'd been missing.</h5>
+<div class="food"><svg width="80" height="80"><use href="#pz"/></svg></div>
+</div>
+</div></div>
+<div class="phone b"><div class="scr">
+<div class="sbar"><span>9:41</span><svg width="38" height="9"><use href="#sb"/></svg></div>
+<div class="sh"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span>Restaurant</span><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
+<div class="pic"><svg width="92" height="92"><use href="#pz"/></svg></div>
+<div class="thumbs"><span></span><span></span><span>+12 photos</span></div>
+<div class="rname">Cantina Senza</div>
+<div class="rsub">Italian · Pizza · Koukaki · €15–25</div>
+<div class="chips"><span class="ok">Safe Score 9.6</span><span>GF menu</span><span>Google 4.8 ★</span></div>
+<div class="tiles"><div><i><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#5b2d91" stroke-width="2.4"><path d="M7 3v18M4 3v6a3 3 0 006 0V3M17 3c-2 2-2 7 0 9v9"/></svg></i><b>Menu</b><small>Gluten-free dishes</small></div><div><i><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#5b2d91" stroke-width="2.4"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></i><b>Reviews</b><small>32 from the community</small></div></div>
+</div></div>
+</div>
+</article>
+
+<style>
+.etf-row{display:grid;grid-template-columns:54px minmax(0,1fr) 52px;gap:10px;align-items:center;width:100%;background:none;border:0;color:inherit;font:inherit;padding:5px 0;cursor:pointer;text-align:left;min-height:30px}
+.etf-row .t{font-family:var(--mono);font-size:13px;color:var(--mute)}
+.etf-row .bar{height:14px;background:#2a261d;border-radius:2px;position:relative}
+.etf-row .bar i{position:absolute;inset:0 auto 0 0;background:#8a7140;border-radius:2px;transition:width .9s cubic-bezier(.2,.7,.2,1),background .2s}
+.etf-row .v{font-size:13px;text-align:right}
+.etf-row:hover .bar i,.etf-row.on .bar i{background:var(--gold)}
+.etf-row.on .t{color:var(--gold2)}
+.etf-info{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--mute);min-height:48px}
+.etf-info b{color:var(--ink);font-weight:500}
+.chart-cap{font-size:13px;color:var(--mute);margin:0 0 12px}
+.win{background:var(--s1);border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.wbar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:var(--s2);border-bottom:1px solid var(--line)}
+.wbar i{width:10px;height:10px;border-radius:50%;background:#3a3732}
+.wbar span{margin-left:10px;flex:1;font-family:var(--mono);font-size:12px;color:var(--mute);background:var(--bg);border-radius:4px;padding:4px 10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wbody{padding:clamp(18px,3vw,28px)}
+</style>
+<article class="proj">
+<div>
+<span class="tag">Data analysis</span><span class="tag">Oct 2026</span>
+<h3 style="margin-top:12px">Which ETF performed best?</h3>
+<p class="k">Data analytics project · 50 of the largest US-listed ETFs</p>
+<p>A simple question with a surprisingly honest answer: there is no single best ETF. It depends on how much risk you are willing to carry. I compared fifty large ETFs on their five-year annualised total return, then put every result next to its fees and its worst drawdown, and judged funds within their own category instead of comparing bonds with semiconductors.</p>
+<ul>
+<li>Semiconductor funds led by far, with SMH at about 37.5% a year, but they are concentrated and more expensive.</li>
+<li>Among broad US funds, Nasdaq-100 trackers returned about 16.4% a year against 13.6% for the S&amp;P 500.</li>
+<li>S&amp;P 500 funds are nearly identical, so fees decide: 0.02% to 0.09%.</li>
+<li>Higher returns came with deeper falls: QQQ dropped about 35% at its worst, VOO about 25%.</li>
+</ul>
+<a class="more" href="https://github.com/loukianosmais/ETF-Performance-Analysis">Read the full analysis on GitHub →</a>
+</div>
+<div class="win">
+<div class="wbar"><i></i><i></i><i></i><span>github.com/loukianosmais/ETF-Performance-Analysis</span></div>
+<div class="wbody">
+<p class="chart-cap">Top 10 by 5-year annualised return · data as of 8 Oct 2026 · tap a bar</p>
+<div id="etf"></div>
+<div class="etf-info" id="etfi"></div>
+</div>
+</div>
+</article>
+
+<style>
+.small{font-size:13px;color:var(--mute)}
+.radar{width:100%;aspect-ratio:2/1.15;display:block}
+.pcb{background:#16452c;border-radius:8px;padding:22px 18px 18px;position:relative;box-shadow:0 30px 60px -30px rgba(0,0,0,.8),inset 0 0 0 1px #24603f;margin-top:18px}
+.pcb .hole{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--s1);box-shadow:0 0 0 3px #c9b35c}
+.pcb .hole:nth-child(1){left:9px;top:9px}.pcb .hole:nth-child(2){right:9px;top:9px}.pcb .hole:nth-child(3){left:9px;bottom:9px}.pcb .hole:nth-child(4){right:9px;bottom:9px}
+.pins{position:absolute;left:50%;top:5px;transform:translateX(-50%);display:flex;gap:4px}
+.pins b{width:6px;height:6px;border-radius:1px;background:#d8c06a}
+.bezel{background:#111;border-radius:4px;padding:8px;margin:0 10px}
+.lcd{background:#9fc23a;background-image:linear-gradient(#0000 92%,#8bab2e 0),linear-gradient(90deg,#0000 92%,#8bab2e 0);background-size:100% 50%,6.25% 100%;border-radius:2px;padding:8px 6px;font-family:var(--mono);color:#20300a;font-size:clamp(13px,2.4vw,18px);line-height:1.6;white-space:pre;overflow:hidden;text-align:center}
+.parts{display:flex;align-items:center;gap:18px;margin-top:16px;padding:0 10px;flex-wrap:wrap}
+.led{width:18px;height:18px;border-radius:50%;background:#4a1616;box-shadow:inset 0 -3px 0 #2a0a0a;transition:background .15s,box-shadow .15s}
+.led.on{background:#ff4d4d;box-shadow:0 0 14px #ff4d4d,inset 0 -3px 0 #c22}
+.buz{width:30px;height:30px;border-radius:50%;background:#1a1a1a;display:grid;place-items:center;box-shadow:inset 0 0 0 2px #333}
+.buz i{width:6px;height:6px;border-radius:50%;background:#000}
+.buz.on{animation:bz .12s linear infinite}
+@keyframes bz{50%{transform:translateX(1px)}}
+.pl{font-family:var(--mono);font-size:11px;color:#a6d3b4}
+.pbtn{width:62px;height:62px;border-radius:12px;background:#2a2a2a;border:0;display:grid;place-items:center;cursor:pointer;box-shadow:inset 0 0 0 2px #3c3c3c}
+.pbtn span{width:38px;height:38px;border-radius:50%;background:#d23b2e;box-shadow:inset 0 -5px 0 #8e2219,0 3px 0 #111;transition:transform .08s}
+.pbtn:active span{transform:translateY(2px);box-shadow:inset 0 -2px 0 #8e2219}
+.pbtn:disabled{cursor:default;opacity:.7}
+</style>
+<article class="proj">
+<div>
+<span class="tag">Arduino UNO R3</span><span class="tag">Sep 2026</span>
+<h3 style="margin-top:12px">Smart object-detection radar</h3>
+<p class="k">Sensors · servo control · real-time feedback</p>
+<p>A small radar built on an Arduino UNO R3. An HC-SR04 ultrasonic sensor sits on an SG90 servo that sweeps from 0° to 180°, measuring the distance to anything in front of it in real time.</p>
+<p>When something comes closer than 20 cm, the servo stops and holds its position, a red LED lights up, a buzzer sounds, and a 16×2 LCD shows the exact distance. When the object moves away, the system goes straight back to scanning.</p>
+<p class="small">Parts: Arduino UNO R3, HC-SR04, SG90 servo, 16×2 LCD, LED, buzzer, breadboard and jumper wires.</p>
+</div>
+<div class="stage">
+<svg class="radar" id="radar" viewBox="0 0 400 230" role="img" aria-label="Animated radar sweep from 0 to 180 degrees, simulating the Arduino radar">
+<g fill="none" stroke="#3a352b" stroke-width="1">
+<path d="M20 210 A180 180 0 0 1 380 210"/><path d="M65 210 A135 135 0 0 1 335 210"/><path d="M110 210 A90 90 0 0 1 290 210"/><path d="M155 210 A45 45 0 0 1 245 210"/>
+<line x1="20" y1="210" x2="380" y2="210"/><line x1="200" y1="210" x2="200" y2="30"/><line x1="200" y1="210" x2="72.7" y2="82.7"/><line x1="200" y1="210" x2="327.3" y2="82.7"/>
+</g>
+<g font-family="JetBrains Mono,monospace" font-size="10" fill="#6d675c"><text x="384" y="224" text-anchor="end">0°</text><text x="200" y="22" text-anchor="middle">90°</text><text x="16" y="224">180°</text></g>
+<path id="sweep" fill="#c9a45c" fill-opacity=".16" d=""/>
+<line id="beam" x1="200" y1="210" x2="380" y2="210" stroke="#c9a45c" stroke-width="1.5"/>
+<circle id="blip" r="5" fill="#ff6b5b" opacity="0"/>
+<circle cx="200" cy="210" r="4" fill="#c9a45c"/>
+</svg>
+<div class="pcb">
+<span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span>
+<div class="pins"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+<div class="bezel"><div class="lcd" id="rlcd">Scanning...
+Angle: 90 deg</div></div>
+<div class="parts"><span class="led" id="rled"></span><span class="pl">LED</span><span class="buz" id="rbuz"><i></i></span><span class="pl">BUZZER</span><span class="pl" id="rstat" style="margin-left:auto">clear</span></div>
+</div>
+</div>
+</article>
+
+<article class="proj">
+<div>
+<span class="tag">Arduino UNO R3</span><span class="tag">Sep 2026</span>
+<h3 style="margin-top:12px">Arduino slot machine</h3>
+<p class="k">Embedded programming · custom LCD characters · sound</p>
+<p>A fun DIY build: an electronic slot machine made entirely with Arduino. Press the button and three reels spin on a 16×2 LCD, each landing on one of five custom-drawn symbols: cherry, lemon, bell, star and diamond.</p>
+<p>The spin slows down gradually until the symbols lock into place, with sound effects from a buzzer. Three of a kind wins, and the machine celebrates with a short melody. The display contrast is set with fixed resistors instead of a potentiometer.</p>
+<p class="small">A small but complete project that mixes hardware, embedded code and a bit of luck.</p>
+</div>
+<div class="stage">
+<div class="pcb" style="margin-top:0">
+<span class="hole"></span><span class="hole"></span><span class="hole"></span><span class="hole"></span>
+<div class="pins"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+<div class="bezel"><div class="lcd" id="slcd" aria-live="polite">★ | ◆ | ♪
+PRESS TO SPIN</div></div>
+<div class="parts"><button class="pbtn" id="spin" type="button" aria-label="Spin the reels"><span></span></button><span class="pl">PUSH BUTTON</span><span class="buz" id="sbuz"><i></i></span><span class="pl">BUZZER</span></div>
+</div>
+<p class="small" id="sres" style="margin:14px 0 0">Press the red button to spin.</p>
+</div>
+</article>
+
+<style>
+.mini{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:28px 0 0;border-top:1px solid var(--line)}
+.mini h3{font-size:26px}
+.mini p{margin:6px 0 0;color:var(--mute);max-width:64ch}
+</style>
+<div class="mini">
+<div>
+<span class="tag">Small project</span><span class="tag">Sep 2026</span>
+<h3 style="margin-top:8px">Football Arcade</h3>
+<p>A browser arcade game built during Anthropic's AI Fluency course, as an exercise in working with an AI model through the 4D framework: Delegation, Description, Discernment and Diligence. It detects whether you're on a phone or a computer and adapts on its own.</p>
+</div>
+<a class="more" href="https://github.com/loukianosmais/football.arcade">View on GitHub →</a>
+</div>
+</div></section>
+
+<style>
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:clamp(36px,5vw,56px)}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:6px;padding:26px}
+.card .who{font-size:13px;color:var(--gold);margin-bottom:10px}
+.card h3{font-size:28px;margin-bottom:12px}
+.card p{color:var(--mute);margin-bottom:14px}
+.evs{display:grid;align-content:start}
+.comm{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,56px)}
+@media(max-width:860px){.comm{grid-template-columns:minmax(0,1fr)}}
+.ev:first-child{border-top:0;padding-top:0}
+.ev{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline}
+.ev b{font-weight:500}
+.ev span{font-size:14px;color:var(--mute)}
+.ev small{display:block;color:var(--mute);font-size:14px}
+</style>
+<section class="sec" id="community"><div class="wrap">
+<span class="num">03 — Community</span>
+<h2>Learning by showing up.</h2>
+<p class="lede" style="margin-top:20px">I try to make room for the people and places where things are actually happening: student teams, conferences, workshops. Every room like that teaches me something a lecture can't, and puts me next to people already doing what I want to do next.</p>
+<div class="cgrid comm">
+<div class="card">
+<div class="who">ACE · Athens Center for Entrepreneurship and Innovation, AUEB</div>
+<h3>Innovacers</h3>
+<p>I'm an active member of ACE's volunteer team, working in two areas: fundraising, where I help find partners and sponsors, and event management, where I help organise events that connect students with the startup ecosystem.</p>
+<span class="tag">Fundraising</span><span class="tag">Event management</span><span class="tag">Since Oct 2026</span>
+</div>
+<div class="evs">
+<div class="ev"><div><b>CEO Initiative Forum</b><small>Fortune Greece's annual business forum, bringing together leaders from across the Greek economy.</small></div><span>2025 · 2026</span></div>
+<div class="ev"><div><b>17th DIY &amp; Home Improvement Conference</b><small>Benaki Museum, Athens. The annual meeting point of Greece's home improvement and renovation industry, with Greek and international speakers.</small></div><span>2026</span></div>
+<div class="ev"><div><b>AI for Business Impact</b><small>Workshop by AETHON Engineering at ACE, AUEB, on how AI creates real value inside a company, from everyday productivity to strategic decisions.</small></div><span>Workshop</span></div>
+<div class="ev"><div><b>AI workshops and talks</b><small>Other workshops and talks on applied AI, to keep learning how it's used in practice.</small></div><span>Ongoing</span></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.certs{margin-top:clamp(36px,5vw,56px);display:grid}
+.cert{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
+.cert:last-child{border-bottom:1px solid var(--line)}
+.cert h3{font-size:clamp(22px,2.6vw,28px)}
+.cert p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.cert a{font-size:14px;color:var(--gold2);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.cert a:hover{text-decoration:underline}
+</style>
+<section class="sec" id="certifications"><div class="wrap">
+<span class="num">04 — Certifications</span>
+<h2>Proof of the learning.</h2>
+<div class="certs">
+<div class="cert"><div><h3>AI Fluency: Framework and Foundations</h3><p>Anthropic · Claude Academy · Sep 2026</p></div><a href="https://academy.claude.com/verify/f39c0dbd0c9e7cc8faf9988944bac9da">Verify →</a></div>
+<div class="cert"><div><h3>Building Effective Human-Agent Teams</h3><p>Anthropic · Claude Academy · Sep 2026</p></div><a href="https://academy.claude.com/verify/7059800915fa4f61fe77e309efd98c0c">Verify →</a></div>
+<div class="cert"><div><h3>Data Analytics Essentials</h3><p>Cisco Networking Academy · Excel, SQL, Tableau · Oct 2026</p></div><a href="https://www.credly.com/badges/dfdfa0c0-ca42-4739-bec6-0475b740bfea">Verify →</a></div>
+<div class="cert"><div><h3>Career Paths</h3><p>Panorama of Entrepreneurship and Career Development · Certificate of attendance · Jul 2026</p></div><span></span></div>
+</div>
+</div></section>
+
+<style>
+.tk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(24px,4vw,40px);margin-top:clamp(36px,5vw,56px)}
+.tk h4{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 14px;color:var(--gold2)}
+.tk ul{list-style:none;margin:0;padding:0}
+.tk li{padding:8px 0;border-top:1px solid var(--line);color:var(--mute)}
+</style>
+<section class="sec" id="toolkit"><div class="wrap">
+<span class="num">05 — Toolkit</span>
+<h2>What I work with.</h2>
+<div class="tk" id="tk"></div>
+</div></section>
+
+<style>
+.out{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.out svg{width:100%;height:auto;display:block}
+.out p{color:var(--mute);font-size:18px;line-height:1.75;max-width:48ch}
+@media(max-width:860px){.out{grid-template-columns:minmax(0,1fr)}}
+.contact{text-align:left}
+.contact h2{font-size:clamp(48px,8vw,96px)}
+.contact h2 i{color:var(--gold)}
+.clist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 32px;margin-top:clamp(36px,5vw,56px)}
+.clist a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none;min-height:44px}
+.clist a span{color:var(--mute);font-size:14px;overflow-wrap:anywhere}
+.clist a:hover b{color:var(--gold2)}
+.clist b{font-weight:500;font-size:18px}
+footer{padding:36px 0 48px;color:#6d675c;font-size:13px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+<section class="sec" id="outdoors"><div class="wrap out">
+<div>
+<span class="num">06 — Beyond the desk</span>
+<h2>Somewhere outdoors.</h2>
+<p style="margin-top:22px">When I'm not studying or building, I like being outside: hiking, mountain trips and long days on the trail. I'm a member of the Hellenic Mountaineering Club of Ilioupoli (ΕΟΣ Ηλιούπολης), which also runs environmental awareness activities I take part in.</p>
+</div>
+<svg viewBox="0 0 480 260" aria-hidden="true">
+<g fill="none" stroke="#c9a45c" stroke-width="1.2">
+<path d="M10 240 C90 230 140 200 190 150 S270 60 300 58 S380 120 470 160" stroke-opacity=".9"/>
+<path d="M40 240 C110 228 155 205 198 166 S268 92 298 90 S365 135 450 170" stroke-opacity=".6"/>
+<path d="M80 240 C135 228 172 210 208 182 S268 124 296 122 S350 152 425 182" stroke-opacity=".42"/>
+<path d="M125 240 C165 230 192 218 220 198 S268 156 294 155 S338 170 398 195" stroke-opacity=".28"/>
+<path d="M170 240 C200 233 218 226 234 214 S270 190 292 189 S325 196 370 210" stroke-opacity=".18"/>
+</g>
+<circle cx="300" cy="58" r="4" fill="#e3c98f"/>
+<line x1="0" y1="248" x2="480" y2="248" stroke="#2a2825"/>
+</svg>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap">
+<span class="num">07 — Contact</span>
+<h2>Let's build<br><i>something.</i></h2>
+<p class="lede" style="margin-top:22px">I'd love to meet people who share the same curiosity, whether that's to learn from you, work together, or start something new.</p>
+<div class="clist">
+<a href="mailto:loukianos.mais@gmail.com"><b>Email</b><span>loukianos.mais@gmail.com</span></a>
+<a href="https://www.linkedin.com/in/loukianos-mais/"><b>LinkedIn</b><span>loukianos-mais</span></a>
+<a href="https://github.com/loukianosmais"><b>GitHub</b><span>loukianosmais</span></a>
+<a href="https://www.instagram.com/louk.mais/"><b>Instagram</b><span>@louk.mais</span></a>
+</div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Loukianos Mais</span><span>Athens, Greece</span></div></footer>
+
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const tk=[
+['AI',['LLMs and AI agents','Claude and the Claude API','Prompting','Human–AI collaboration']],
+['Hardware',['Arduino','C++','Sensors and modules','Circuit design']],
+['Data',['Excel','SQL','Tableau','Python']],
+['Web',['HTML and CSS','JavaScript','Browser games','GitHub Pages']],
+['Business',['Pitching','Fundraising','Event management','Market research']],
+['Languages',['Greek · native','English · professional']]
+];
+document.getElementById('tk').innerHTML=tk.map(([h,l])=>`<div><h4>${h}</h4><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const etf=[
+['SMH','VanEck Semiconductor ETF','Sector / thematic',37.5,76.0,'0.35%'],
+['SOXX','iShares Semiconductor ETF','Sector / thematic',31.7,93.8,'0.33%'],
+['XLK','Technology Select Sector SPDR','Sector / thematic',22.0,36.8,'0.08%'],
+['VGT','Vanguard Information Technology','Sector / thematic',20.8,33.1,'0.09%'],
+['QQQM','Invesco NASDAQ 100 ETF','US growth',16.4,22.9,'0.15%'],
+['QQQ','Invesco QQQ Trust','US growth',16.4,22.8,'0.18%'],
+['SPYG','SPDR Portfolio S&P 500 Growth','US growth',14.8,18.7,'0.04%'],
+['SCHG','Schwab US Large-Cap Growth','US growth',14.7,12.5,'0.04%'],
+['VUG','Vanguard Growth ETF','US growth',13.9,13.0,'0.04%'],
+['VOO','Vanguard S&P 500 ETF','US broad market',13.6,16.3,'0.03%']
+];
+const box=document.getElementById('etf'),info=document.getElementById('etfi');
+const esc=s=>s.replace(/&/g,'&amp;');
+box.innerHTML=etf.map((e,i)=>`<button class="etf-row" type="button" data-i="${i}"><span class="t">${e[0]}</span><span class="bar"><i style="width:0"></i></span><span class="v">${e[3].toFixed(1)}%</span></button>`).join('');
+const rows=[...box.children];
+const show=i=>{const e=etf[i];rows.forEach((r,j)=>r.classList.toggle('on',j===i));info.innerHTML=`<b>${e[0]} · ${esc(e[1])}</b><br>${e[2]} · 5Y ${e[3].toFixed(1)}% a year · 1Y ${e[4].toFixed(1)}% · fee ${e[5]}`};
+rows.forEach(r=>{r.addEventListener('click',()=>show(+r.dataset.i));r.addEventListener('mouseenter',()=>show(+r.dataset.i))});
+show(0);
+const fill=()=>rows.forEach((r,i)=>r.querySelector('i').style.width=(etf[i][3]/37.5*100)+'%');
+const eo=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)){fill();eo.disconnect()}},{threshold:.3});
+eo.observe(box);
+
+const sweep=document.getElementById('sweep'),beam=document.getElementById('beam'),blip=document.getElementById('blip');
+const rlcd=document.getElementById('rlcd'),rled=document.getElementById('rled'),rbuz=document.getElementById('rbuz'),rstat=document.getElementById('rstat');
+const cx=200,cy=210,R=180;
+const pt=(a,r)=>[cx+r*Math.cos(a*Math.PI/180),cy-r*Math.sin(a*Math.PI/180)];
+const target={a:118,d:14};
+let ang=0,dir=1,hold=0,last=0,vis=true;
+function frame(t){
+  const dt=Math.min(64,t-last||16);last=t;
+  if(!vis){requestAnimationFrame(frame);return}
+  if(hold>0){hold-=dt;if(hold<=0){target.a=25+Math.random()*130;target.d=6+Math.round(Math.random()*12);ang+=dir*6}}
+  else{ang+=dir*dt*0.06;if(ang>=180){ang=180;dir=-1}if(ang<=0){ang=0;dir=1}
+    if(Math.abs(ang-target.a)<1.2){ang=target.a;hold=2400}}
+  const [x,y]=pt(ang,R),tr=dir>0?Math.max(0,ang-24):Math.min(180,ang+24),[x2,y2]=pt(tr,R);
+  beam.setAttribute('x2',x.toFixed(1));beam.setAttribute('y2',y.toFixed(1));
+  sweep.setAttribute('d',`M${cx} ${cy}L${x2.toFixed(1)} ${y2.toFixed(1)}A${R} ${R} 0 0 ${dir>0?0:1} ${x.toFixed(1)} ${y.toFixed(1)}Z`);
+  const a=Math.round(ang),on=hold>0;
+  if(on){const [bx,by]=pt(target.a,target.d/20*R*.5);blip.setAttribute('cx',bx);blip.setAttribute('cy',by);blip.setAttribute('opacity',(Math.floor(t/250)%2)?1:.35);
+    rlcd.textContent='OBJECT DETECTED\nDist: '+target.d+' cm';rstat.textContent='< 20 cm';}
+  else{blip.setAttribute('opacity',0);rlcd.textContent='Scanning...\nAngle: '+a+' deg';rstat.textContent='clear';}
+  rled.classList.toggle('on',on);rbuz.classList.toggle('on',on);
+  requestAnimationFrame(frame);
+}
+const ro=new IntersectionObserver(es=>{vis=es[0].isIntersecting},{threshold:0});
+ro.observe(document.getElementById('radar'));
+if(reduce){const [x,y]=pt(118,R);beam.setAttribute('x2',x);beam.setAttribute('y2',y);}
+else requestAnimationFrame(frame);
+
+const sym=['●','◐','♪','★','◆'],names=['cherries','lemons','bells','stars','diamonds'];
+const slcd=document.getElementById('slcd'),btn=document.getElementById('spin'),res=document.getElementById('sres'),sbuz=document.getElementById('sbuz');
+const cur=[3,4,2];
+const draw=l2=>slcd.textContent=cur.map(i=>sym[i]).join(' | ')+'\n'+l2;
+btn.addEventListener('click',()=>{
+  btn.disabled=true;sbuz.classList.add('on');res.textContent='Spinning…';
+  const win=Math.random()<.25,base=Math.floor(Math.random()*5);
+  const out=[0,1,2].map(()=>win?base:Math.floor(Math.random()*5));
+  if(!win&&out[0]===out[1]&&out[1]===out[2])out[2]=(out[2]+1)%5;
+  let done=0;
+  [0,1,2].forEach(i=>{
+    let n=0,steps=reduce?1:12+i*7,delay=45;
+    const tick=()=>{n++;cur[i]=n>=steps?out[i]:Math.floor(Math.random()*5);draw('SPINNING...');
+      if(n<steps){delay*=1.12;setTimeout(tick,delay)}
+      else if(++done===3){draw(win?'*** WINNER ***':'TRY AGAIN');btn.disabled=false;
+        res.textContent=win?`Three ${names[base]}. Cue the victory melody.`:'No luck this time. Press again?';
+        setTimeout(()=>sbuz.classList.remove('on'),win?900:150)}};
+    tick();
+  });
+});
+}
+</script>
+</body>
+</html>
