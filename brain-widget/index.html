@@ -13,11 +13,32 @@ html,body{margin:0;height:100%;background:#020203;overflow:hidden;font:600 15px 
 #forms button{font:inherit;color:inherit;height:44px;border-radius:22px;border:1px solid #f2f0ea33;background:#0a0a0ecc;padding:0}
 #forms button[aria-pressed=true]{background:#f2f0ea;color:#050507;border-color:#f2f0ea}
 #forms button:focus-visible{outline:2px solid #7fb4ff;outline-offset:2px}
+#labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.label{position:absolute;left:0;top:0;text-align:center;white-space:nowrap;opacity:0;transition:opacity .25s;text-shadow:0 0 6px #000,0 1px 10px #000}
+.label.on{opacity:1}
+.label b{display:flex;align-items:center;justify-content:center;gap:6px;font-size:15px;font-weight:600}
+.label.on.far{opacity:.6}
+.label.active b{font-size:20px}
+.label small{display:block;font-size:13px;font-weight:400;color:#c9c5cf}
+.dot{flex:none;width:8px;height:8px;border-radius:50%}
+#groups{display:none}
+.named #groups{position:fixed;left:0;right:0;bottom:calc(124px + env(safe-area-inset-bottom));display:flex;gap:8px;overflow-x:auto;padding:0 16px;scrollbar-width:none}
+#groups::-webkit-scrollbar{display:none}
+#groups button{flex:none;display:flex;align-items:center;gap:8px;font:inherit;color:inherit;height:44px;padding:0 14px;border-radius:22px;border:1px solid #f2f0ea33;background:#0a0a0ecc}
+#groups .all{position:sticky;left:0;z-index:1;background:#f2f0ea;color:#050507}
+#groups button[hidden]{display:none}
+#groups button.off{color:#f2f0eaa6}
+#groups button[aria-pressed=true]{border-color:#f2f0ea;background:#26262e}
+#groups .num{font-weight:400;color:#c9c5cf}
+#groups button:focus-visible{outline:2px solid #7fb4ff;outline-offset:-2px}
+@media(orientation:landscape){.named #groups{bottom:calc(72px + env(safe-area-inset-bottom))}}
 @media(orientation:landscape){#forms{grid-template-columns:repeat(6,minmax(0,116px))}}
 </style>
 </head>
 <body>
 <div id="scene" role="img" aria-label="Τρισδιάστατος εγκέφαλος από σωματίδια. Σύρε για να τον στρίψεις."></div>
+<div id="labels" aria-hidden="true"></div>
+<nav id="groups" aria-label="Ομάδες"></nav>
 <nav id="forms" aria-label="Μορφή"></nav>
 <script>
 // Αν η συσκευή δεν ανοίγει 3D, δείχνει τις φωτογραφίες του να γυρνάνε.
@@ -29,6 +50,6 @@ addEventListener('error', () => {
   document.getElementById('scene').append(i); next(); setInterval(next, 1500);
 });
 </script>
-<script src="brain.js"></script>
+<script src="brain.js?v=3"></script>
 </body>
 </html>
